@@ -62,6 +62,6 @@ The short stability test reports measured errors. For the full $10^{16}$ s integ
 
 | Author | Contribution |
 | --- | --- |
-| Nilanjana Bagchi Aurpa | Formulated the reaction network, evaluated and validated the rates, derived the abundance equations and Jacobian, analysed initial stiffness and wrote the project report. |
-| Ayush Kumar | Implemented numerical integration, tracked hydrogen depletion, ran the temperature sweep and prepared the presentation. |
-| Maxelline Flora Njie | Compared the numerical methods and interpreted the physical results, including the nitrogen-14 bottleneck and the temperature dependence of hydrogen burning. |
+| Nilanjana Bagchi Aurpa | Formulated the CNO-I reaction network,validated the reaction rates, derived the abundance equations. She formulated the research question and prepared the final project report. |
+| Ayush Kumar | Implemented the numerical integration part including formulation of implicit and explicit methods. He also prepared the project presentation and contributed to report writing. |
+| Maxelline Flora Njie | compared the numerical methods and interpreted the Jacobian and physical results, including the accumulation of nitrogen-14 and the temperature dependence of hydrogen burning and contributed to report writing. |
