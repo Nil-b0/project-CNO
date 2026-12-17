@@ -1,6 +1,6 @@
 # Modelling hydrogen burning in the CNO-I cycle
 
-*Numerical Methods Project · Paris Physics Masters*
+*Numerical Methods Project · M1 Paris Physics Masters 2026-2027*
 
 How can we follow millions of years of hydrogen burning when some nuclei decay in minutes? This project uses the CNO-I cycle to investigate how widely separated reaction timescales affect the stability, accuracy and computational cost of numerical integration.
 
